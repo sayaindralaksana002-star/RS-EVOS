@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RS EVOS - Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <h1>Welcome Admin</h1>
+    <button class="refresh">Refresh</button>
+  </header>
+
+  <div class="container">
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <h2>RS EVOS</h2>
+      <nav>
+        <a href="#register" class="active">Register</a>
+        <a href="#poli">Poli</a>
+        <a href="#pembayaran">Pembayaran</a>
+        <a href="#apotek">Apotek</a>
+      </nav>
+      <button class="logout">Log out</button>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="content">
+      <section id="register" class="page">
+        <h2>Patient</h2>
+        <div class="card">
+          <h3>Add Patient</h3>
+          <form>
+            <label>Full Name</label>
+            <input type="text" placeholder="Full Name" />
+
+            <label>Email</label>
+            <input type="email" placeholder="Email" />
+
+            <label>Gender</label>
+            <input type="text" placeholder="Male/Female" />
+
+            <label>Phone No</label>
+            <input type="text" placeholder="Phone Number" />
+
+            <label>Address</label>
+            <input type="text" placeholder="Address" />
+
+            <button type="submit" class="submit">Submit</button>
+          </form>
+        </div>
+
+        <h3>Patient Lists</h3>
+        <div class="list"></div>
+      </section>
+
+      <section id="poli" class="page hidden">
+        <h2>Poli</h2>
+        <div class="card">
+          <label>Data Keluhan Pasien</label>
+          <textarea rows="4" placeholder="Masukkan keluhan pasien..."></textarea>
+
+          <label>Diagnosa Penyakit</label>
+          <input type="text" placeholder="Diagnosa" />
+
+          <button class="submit">Submit</button>
+        </div>
+
+        <div class="resep">
+          <h3>Resep Obat</h3>
+          <select multiple size="6">
+            <option>Paracetamol</option>
+            <option>Amoxicillin</option>
+            <option>Cetirizine</option>
+            <option>Ibuprofen</option>
+            <option>Omeprazole</option>
+          </select>
+
+          <div class="total">
+            <label>Total Obat</label>
+            <input type="text" value="Paracetamol, Paracetamol" />
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
